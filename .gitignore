@@ -1,0 +1,18 @@
+# Large sample data (keep locally, do not commit)
+SampleFiles/
+*.sog
+*.ply
+
+# Build output
+dist/
+*.zip
+
+# Python
+__pycache__/
+*.pyc
+
+# Editors / OS
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store

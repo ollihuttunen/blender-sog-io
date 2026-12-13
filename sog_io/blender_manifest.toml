@@ -1,0 +1,26 @@
+schema_version = "1.0.0"
+
+id = "sog_io"
+version = "0.1.0"
+name = "SOG Gaussian Splat I/O"
+tagline = "Import and export SOG (PlayCanvas) and Gaussian splat PLY files"
+maintainer = "Olli Huttunen"
+type = "add-on"
+
+website = "https://github.com/ollihuttunen/blender-sog-io"
+
+tags = ["Import-Export"]
+
+blender_version_min = "5.3.0"
+
+license = ["SPDX:GPL-3.0-or-later"]
+
+[permissions]
+files = "Read and write Gaussian splat files (.sog, meta.json, .ply)"
+
+[build]
+paths_exclude_pattern = [
+  "__pycache__/",
+  "*.pyc",
+  "/.git/",
+]
