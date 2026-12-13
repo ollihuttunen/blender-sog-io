@@ -4,6 +4,12 @@ Open **PlayCanvas SOG** Gaussian splat files in Blender 5.3+ by dragging them in
 viewport, edit them with Blender's tools, and save them back as **SOG** or as a standard
 **Gaussian splat PLY**.
 
+
+
+https://github.com/user-attachments/assets/cf1abcd8-0f78-4bf0-a0ca-0def20c6eaf9
+
+
+
 Blender 5.3 added native Gaussian splat support (PLY and SPZ import and rendering), but
 it cannot read SOG files, and it cannot export splats at all. This
 extension fills both gaps. It is written in pure Python and numpy, with no external
