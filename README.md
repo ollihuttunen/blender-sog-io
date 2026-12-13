@@ -22,9 +22,10 @@ also works here: viewport display, rendering, Geometry Nodes and the Spreadsheet
 
 ## Installation
 
-1. Download `sog_io-x.y.z.zip` from the [Releases](../../releases) page.
-2. In Blender 5.3, go to **Edit → Preferences → Get Extensions**, open the **⌄** menu
-   in the top right and choose **Install from Disk…**. Then select the zip.
+1. Download `sog_io-x.y.z.zip` from the [Releases](../../releases) page. Do not unzip it.
+2. **Drag the zip into the Blender window** and confirm the install, or go to
+   **Edit → Preferences → Get Extensions**, open the **⌄** menu in the top right, choose
+   **Install from Disk…** and select the zip.
 
 ## Usage
 
