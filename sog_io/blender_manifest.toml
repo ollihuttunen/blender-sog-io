@@ -1,13 +1,14 @@
 schema_version = "1.0.0"
 
 id = "sog_io"
-version = "0.1.0"
+version = "0.1.1"
 name = "SOG Gaussian Splat I/O"
 tagline = "Import and export SOG (PlayCanvas) and Gaussian splat PLY files"
 maintainer = "Olli Huttunen"
 type = "add-on"
 
 website = "https://github.com/ollihuttunen/blender-sog-io"
+support = "https://github.com/ollihuttunen/blender-sog-io/issues"
 
 tags = ["Import-Export"]
 

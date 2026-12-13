@@ -133,7 +133,17 @@ def test_transform():
     check("non-uniform scale covariance", rel < 1e-4, f"rel err {rel:.2e}")
 
 
+def test_version_matches_manifest():
+    import tomllib
+    import sog_io
+    with open(os.path.join(ROOT, "sog_io", "blender_manifest.toml"), "rb") as f:
+        manifest = tomllib.load(f)
+    check("VERSION matches manifest", sog_io.VERSION == manifest["version"],
+          f"{sog_io.VERSION} vs {manifest['version']}")
+
+
 def main(sample_dir):
+    test_version_matches_manifest()
     test_transform()
     ply_path = os.path.join(sample_dir, "Puma-Taiga_crop.ply")
     v2_path = os.path.join(sample_dir, "Puma-Taiga_cropV2.sog")
