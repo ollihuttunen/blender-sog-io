@@ -6,6 +6,7 @@ SampleFiles/
 # Local media (screenshots, screen recordings)
 images/
 vid/
+listing/
 
 # Build output
 dist/
