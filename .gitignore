@@ -3,6 +3,10 @@ SampleFiles/
 *.sog
 *.ply
 
+# Local media (screenshots, screen recordings)
+images/
+vid/
+
 # Build output
 dist/
 *.zip
